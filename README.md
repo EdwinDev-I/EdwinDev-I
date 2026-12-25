@@ -20,7 +20,6 @@ My interests include:
 - 🛡️ Threat Detection & Incident Response
 - 🌐 Network Security
 - ☁️ Cloud Security
-- 💻 Full Stack Development
 - ⚙️ Automation & Security Tools
 
 I enjoy building projects, experimenting with security labs, and learning how modern systems are protected.
@@ -158,14 +157,6 @@ Security monitoring environment using:
 
 ---
 
-## 🌐 Full Stack Applications
-
-Building applications using:
-
-- Frontend Technologies
-- Backend APIs
-- Databases
-- Authentication Systems
 
 ### Finished Projects And Also Ongoing Projects:
 
