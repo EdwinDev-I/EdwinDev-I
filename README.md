@@ -147,18 +147,7 @@ I enjoy building projects, experimenting with security labs, and learning how mo
 
 # 🚀 Featured Projects
 
-
-## 🛡️ SOC Home Lab
-
-Security monitoring environment using:
-
-- Wazuh SIEM
-- Linux Servers
-- Log Analysis
-- File Integrity Monitoring
-
 ---
-
 
 ### Finished Projects And Also Ongoing Projects:
 
