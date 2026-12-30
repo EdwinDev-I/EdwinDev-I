@@ -116,6 +116,8 @@ I enjoy building projects, experimenting with security labs, and learning how mo
 
 <img src="https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3">
 
+<img src="https://img.shields.io/badge/BASH-black?style=for-the-badge&logo=bash">
+
 </p>
 
 
