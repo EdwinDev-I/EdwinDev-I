@@ -2,7 +2,7 @@
 
 <div align="center">
 
-## 🛡️ Cybersecurity Enthusiast | 💻 Software Engineer | 🌐 Tech Builder
+## 🔍 Technology Researcher
 
 </div>
 
@@ -163,6 +163,8 @@ Security monitoring environment using:
 [🛡️AegisSOC: Cloud-Based Threat Detection and Response Lab](https://github.com/EdwinDev-I/AWS-AegisSOC-Monitoring-Lab.git)
 
 [🌙Dream-Atlas](https://github.com/EdwinDev-I/Dream-Atlas.git)
+
+[🔍EDDYRecon](https://github.com/EdwinDev-I/EDDYRecon.git)
 
 ---
 
