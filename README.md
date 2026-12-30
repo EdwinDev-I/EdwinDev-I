@@ -147,8 +147,6 @@ I enjoy building projects, experimenting with security labs, and learning how mo
 
 # 🚀 Featured Projects
 
----
-
 ### Finished Projects And Also Ongoing Projects:
 
 [🛡️AegisSOC: Cloud-Based Threat Detection and Response Lab](https://github.com/EdwinDev-I/AWS-AegisSOC-Monitoring-Lab.git)
